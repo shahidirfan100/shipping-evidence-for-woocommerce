@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 144" role="img" aria-labelledby="title desc">
+  <title id="title">Shipping Evidence for WooCommerce</title>
+  <desc id="desc">A shipping parcel and magnifier mark beside the Shipping Evidence wordmark.</desc>
+  <g transform="translate(14 15) scale(.7)">
+    <rect width="160" height="160" rx="24" fill="#f2f6f3"/>
+    <path d="M40 47 78 30l39 17v44l-39 20-38-19Z" fill="#1d6660"/>
+    <path d="m40 47 38 18 39-18M78 65v46" fill="none" stroke="#d9eee5" stroke-linejoin="round" stroke-width="4"/>
+    <path d="m58 38 39 18v17" fill="none" stroke="#efbc67" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <circle cx="111" cy="116" r="22" fill="#f2f6f3" stroke="#173b3b" stroke-width="7"/>
+    <path d="m127 132 16 16" fill="none" stroke="#173b3b" stroke-linecap="round" stroke-width="8"/>
+    <path d="M101 116h20M101 109h12M101 123h9" fill="none" stroke="#1d6660" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <text x="150" y="67" fill="#173b3b" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Shipping Evidence</text>
+  <text x="151" y="101" fill="#56666a" font-family="Arial, Helvetica, sans-serif" font-size="19">for WooCommerce</text>
+</svg>

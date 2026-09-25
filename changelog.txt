@@ -1,0 +1,5 @@
+1.0.0 - Initial release
+* Added a read-only shipping evidence panel to HPOS and legacy WooCommerce order editors.
+* Added normalized shipping summaries, evidence status labels, and expandable sanitized metadata.
+* Added masked TXT and JSON reports with local browser copy and download actions.
+* Added report defaults for extra metadata and postcode preview length.

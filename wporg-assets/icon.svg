@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Shipping Evidence icon</title>
+  <rect width="160" height="160" fill="#f2f6f3"/>
+  <g transform="translate(12 12) scale(.82)">
+    <g transform="translate(24 23)">
+      <path d="M17 19 55 2l39 17v44L55 82 17 63Z" fill="#1d6660"/>
+      <path d="m17 19 38 18 39-20M55 37v45" fill="none" stroke="#d9eee5" stroke-linejoin="round" stroke-width="4"/>
+      <path d="m35 11 39 18v17" fill="none" stroke="#efbc67" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    </g>
+    <g transform="translate(83 83)">
+      <circle cx="22" cy="22" r="25" fill="#f2f6f3" stroke="#173b3b" stroke-width="8"/>
+      <path d="m40 41 18 18" fill="none" stroke="#173b3b" stroke-linecap="round" stroke-width="9"/>
+      <path d="M10 22h24M10 14h14M10 30h10" fill="none" stroke="#1d6660" stroke-linecap="round" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

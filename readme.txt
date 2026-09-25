@@ -1,4 +1,5 @@
 === Shipping Evidence for WooCommerce ===
+Contributors: shahidirfan100
 Tags: woocommerce, shipping, order, support, report
 Requires at least: 6.5
 Tested up to: 7.1

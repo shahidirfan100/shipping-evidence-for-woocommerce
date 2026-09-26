@@ -8,7 +8,8 @@
  * Requires Plugins:  woocommerce
  * WC requires at least: 8.0
  * WC tested up to:   11.1.2
- * Author:            Shahid
+ * Author:            Shahid Irfan
+ * Author URI:        https://profiles.wordpress.org/shahidirfan100/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       shipping-evidence-for-woocommerce

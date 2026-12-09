@@ -1,3 +1,6 @@
+1.0.1 - WordPress 7.2 compatibility
+* Updated the tested WordPress version to 7.2 after compatibility checks.
+
 1.0.0 - Initial release
 * Added a read-only shipping evidence panel to HPOS and legacy WooCommerce order editors.
 * Added normalized shipping summaries, evidence status labels, and expandable sanitized metadata.

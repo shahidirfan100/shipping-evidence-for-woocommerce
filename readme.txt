@@ -4,7 +4,7 @@ Tags: woocommerce, shipping, order, support, report
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 8.0
@@ -60,6 +60,9 @@ No. Copy and download actions run in the browser. The plugin does not save repor
 3. The settings page controls postcode masking and optional stored shipping fields.
 
 == Changelog ==
+
+= 1.0.1 =
+* Updated the tested WordPress version to 7.2 after compatibility checks.
 
 = 1.0.0 =
 * Added a read-only order shipping evidence panel for HPOS and legacy order screens.

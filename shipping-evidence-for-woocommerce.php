@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Shipping Evidence for WooCommerce
  * Description:       Review the shipping evidence stored with a WooCommerce order and share a privacy-safe report.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SEFW_VERSION', '1.0.0' );
+define( 'SEFW_VERSION', '1.0.1' );
 define( 'SEFW_FILE', __FILE__ );
 define( 'SEFW_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SEFW_URL', plugin_dir_url( __FILE__ ) );

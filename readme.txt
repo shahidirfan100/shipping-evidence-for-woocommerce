@@ -16,6 +16,12 @@ See the shipping method, amount, stored details, taxes, and missing evidence on 
 
 Shipping Evidence for WooCommerce reads the shipping data saved with an order and presents it in a read-only panel on the WooCommerce order editor. It helps store managers answer support questions with the evidence already on the order.
 
+= Video walkthrough =
+
+Review the shipping method and charge saved on a WooCommerce order, then export a redacted report.
+
+https://www.youtube.com/watch?v=F-Okl_aCx0Y
+
 The panel shows the method title and IDs, shipping total, tax amount, recognizable carrier or rate metadata, shipping destination, and products. It labels fields as Present, Not stored, or Unknown. It never guesses a carrier, service, or rule from a method name.
 
 Copy or download a TXT or JSON support report for one order. Reports omit customer names, email addresses, phone numbers, and street addresses. Postcodes are masked. You can include other compatible shipping-line fields in each report; the default is off.

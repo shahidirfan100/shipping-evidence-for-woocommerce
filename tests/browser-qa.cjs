@@ -190,7 +190,10 @@ async function run(browser) {
       await goto(page, origin + '/');
       assert.ok(!requests.some(req => req.url.includes(assetPrefix)), 'Shipping assets loaded on unrelated frontend');
       const after = wpEval('echo wp_json_encode(wc_get_order(' + fixture.orderId + ')->get_data());');
-      assert.deepEqual(after, fixture.before, 'Read-only report changed the order');
+      // WooCommerce itself sets _edit_lock when a manager opens the HPOS editor.
+      // Compare all business fields and every other metadata key; the CLI report check is fully strict.
+      const businessData = order => ({ ...order, meta_data: order.meta_data.filter(meta => meta.key !== '_edit_lock') });
+      assert.deepEqual(businessData(after), businessData(fixture.before), 'Read-only report changed the order');
     } catch (e) {
       await page.screenshot({ path: path.join(artifacts, size.width + '-failure.png'), fullPage: true }).catch(() => {});
       throw e;

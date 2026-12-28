@@ -71,8 +71,15 @@ async function createPage(browser, size, label) {
     const root = page.locator(selector).first();
     await root.waitFor({ state: 'visible' });
     await page.waitForLoadState('load');
-    const layout = await root.evaluate(el => ({ width: el.clientWidth, scrollWidth: el.scrollWidth, viewport: innerWidth, right: el.getBoundingClientRect().right, left: el.getBoundingClientRect().left }));
-    assert.ok(layout.width > 0 && layout.scrollWidth <= layout.width + 3 && layout.right <= layout.viewport + 3 && layout.left >= -3,
+    const layout = await root.evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      // The order header deliberately meets the metabox edges with negative 12px margins.
+      const header = el.matches('.sefw') && el.querySelector('.sefw-header');
+      const headerRect = header && header.getBoundingClientRect();
+      const bleed = headerRect ? Math.max(0, Math.min(12, headerRect.right - rect.right)) : 0;
+      return { width: el.clientWidth, scrollWidth: el.scrollWidth, viewport: innerWidth, right: Math.max(rect.right, headerRect?.right ?? rect.right), left: Math.min(rect.left, headerRect?.left ?? rect.left), bleed };
+    });
+    assert.ok(layout.width > 0 && layout.scrollWidth <= layout.width + layout.bleed + 3 && layout.right <= layout.viewport + 3 && layout.left >= -3,
       'Plugin layout overflows viewport: ' + JSON.stringify(layout));
     await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') });
     const result = await page.evaluate(async selector => {

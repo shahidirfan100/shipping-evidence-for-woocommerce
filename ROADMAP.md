@@ -27,3 +27,9 @@ These are published descriptions and rounded install bands observed on the revie
 - **FAQ to answer** — Can this recover a carrier quote that the order never stored?
 
 Record the first 20 WordPress.org results for “WooCommerce why was shipping charged” in the same locale each week for eight weeks. Record absence as outside the first 20. Keep the slug fixed. Compare four weeks before and after the description change, log release dates and track the public install band. Treat 10+ active installs as a planning target, not a prediction. If visibility improves without a band change, observe five first-time users attempting the pictured task before adding features.
+
+## Pre-release browser quality gate (proposed 28 December 2026)
+
+Before the next release, require the existing `wordpress-72.yml` workflow on the exact main commit. The three checkout-local WooCommerce/PHP/WordPress fixtures cover the advertised minimum and current tested stack, including legacy and HPOS order storage. The Chromium suite captures Console, Runtime and Network DevTools events; fails on local HTTP errors, network failures and uncaught script errors; checks plugin-owned layout, serious/critical WCAG violations and a broad page-load timeout at desktop, tablet and phone widths; and archives synthetic test evidence and PHP diagnostics. Third-party browser requests are blocked for isolation and recorded, with plugin-initiated external requests treated as errors. Existing PHP lint, activation/deactivation and official Plugin Check remain required. Browser timings are CI diagnostics, not claimed production benchmarks.
+
+Exercise privacy-safe TXT/JSON download and clipboard, order data preservation, empty and split shipments, redirected settings save, merchant permissions and unrelated-page assets. Full extension interoperability remains a separate roadmap test.

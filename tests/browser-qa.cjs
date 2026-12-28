@@ -147,7 +147,11 @@ async function download(page, selector) {
   return fs.readFileSync(await file.path(), 'utf8');
 }
 async function run(browser) {
-  await checkSubscriber(browser, orderUrl(fixture.orderId), '.sefw');
+  // WooCommerce's own HPOS editor can return a 500 denial for users with no order capability.
+  // Verify the plugin's actual capability guard directly, and its browser settings permission separately.
+  await checkSubscriber(browser, settings, '.sefw-settings');
+  const deniedPanel = wpEval('$u=get_user_by("login","ci-subscriber"); wp_set_current_user($u->ID); ob_start(); SEFW_Admin::render_box(wc_get_order(' + fixture.orderId + ')); echo wp_json_encode(ob_get_clean());');
+  assert.equal(deniedPanel, '', 'Subscriber received order evidence');
   for (const size of viewports) {
     const test = await createPage(browser, size, String(size.width));
     const { page, context, inspect, requests } = test;
